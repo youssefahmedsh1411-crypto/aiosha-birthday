@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Aisha ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(to bottom, #111, #1e1e1e);
+      color: white;
+      text-align: center;
+    }
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #000;
+    }
+    header h1 {
+      font-size: 3rem;
+      animation: fadeIn 3s ease-in-out;
+    }
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      animation: fadeIn 4s ease-in-out;
+    }
+    section {
+      padding: 60px 20px;
+    }
+    .message {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.2rem;
+      line-height: 2;
+    }
+    .countdown {
+      font-size: 2rem;
+      margin-top: 20px;
+    }
+    iframe {
+      margin-top: 30px;
+      border-radius: 20px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Happy Birthday Aisha ❤️</h1>
+    <p>كل سنة وانتي أجمل حاجة حصلتلي في حياتي</p>
+  </header>
+
+  <section>
+    <h2>العد التنازلي لعيد ميلادك 🎂</h2>
+    <div class="countdown" id="countdown"></div>
+  </section>
+
+  <section>
+    <h2>رسالة ليكي 💌</h2>
+    <div class="message">
+      وجودك في حياتي نعمة كبيرة بحمد ربنا عليها كل يوم ❤️<br>
+      ضحكتك بتغير يومي، وكلامك بيريح قلبي.<br>
+      نفسي أفضل جنبك دايمًا وأشوفك أسعد واحدة في الدنيا.<br><br>
+      Happy Birthday يا أجمل عيون شافتها عيني 💖
+    </div>
+  </section>
+
+  <section>
+    <h2>أغنيتنا 🎶</h2>
+    <iframe width="300" height="170"
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&loop=1&playlist=dQw4w9WgXcQ"
+      allow="autoplay"></iframe>
+  </section>
+
+  <script>
+    const birthday = new Date("2026-02-21T00:00:00").getTime();
+    const countdown = document.getElementById("countdown");
+
+    setInterval(() => {
+      const now = new Date().getTime();
+      const diff = birthday - now;
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+      countdown.innerHTML = days + " يوم " + hours + " ساعة " + minutes + " دقيقة " + seconds + " ثانية";
+    }, 1000);
+  </script>
+
+</body>
+</html>
